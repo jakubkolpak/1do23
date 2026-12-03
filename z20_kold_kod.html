@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 20 - kod</title>
+<script>
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<textarea cols="90" rows="24">
+<html>
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 20</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 20
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function AB_kol(xa_kol, ya_kol, xb_kol, yb_kol) {
+  return Math.sqrt(Math.pow(xb_kol - xa_kol, 2) + Math.pow(yb_kol - ya_kol, 2));
+}
+function BC_kol(xb_kol, yb_kol, xc_kol, yc_kol) {
+  return Math.sqrt(Math.pow(xc_kol - xb_kol, 2) + Math.pow(yc_kol - yb_kol, 2));
+}
+function AC_kol(xa_kol, ya_kol, xc_kol, yc_kol) {
+  return Math.sqrt(Math.pow(xc_kol - xa_kol, 2) + Math.pow(yc_kol - ya_kol, 2));
+}
+function liczba_kol(id) {
+  return parseFloat(document.getElementById(id).value);
+}
+function oblicz_koldysz() {
+  var xa_kol = liczba_kol("xa"), ya_kol = liczba_kol("ya");
+  var xb_kol = liczba_kol("xb"), yb_kol = liczba_kol("yb");
+  var xc_kol = liczba_kol("xc"), yc_kol = liczba_kol("yc");
+  document.getElementById("wynik").innerHTML =
+    "|AB| = " + AB_kol(xa_kol, ya_kol, xb_kol, yb_kol).toFixed(2) + "<br>" +
+    "|BC| = " + BC_kol(xb_kol, yb_kol, xc_kol, yc_kol).toFixed(2) + "<br>" +
+    "|AC| = " + AC_kol(xa_kol, ya_kol, xc_kol, yc_kol).toFixed(2);
+}
+</script>
+</head>
+<body>
+<h2>Długości boków trójkąta ABC</h2>
+A: x=<input size="5" id="xa"> y=<input size="5" id="ya"><br><br>
+B: x=<input size="5" id="xb"> y=<input size="5" id="yb"><br><br>
+C: x=<input size="5" id="xc"> y=<input size="5" id="yc"><br><br>
+<input type="button" value="Oblicz" onclick="oblicz_koldysz()">
+<div id="wynik" style="color:blue;font-size:30px;"></div>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>
+</textarea>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

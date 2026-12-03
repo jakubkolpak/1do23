@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 17 - kod</title>
+<script>
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<textarea cols="90" rows="24">
+<html>
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 17</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 17
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<h2>Zadanie 17 - teoria</h2>
+<p><b>1. Cztery sposoby wyprowadzania danych w JS</b><br>
+<b><u>document.write()</u></b> - zapis bezpośrednio na stronę,<br>
+<b><u>alert()</u></b> - wyświetlenie w okienku dialogowym,<br>
+<b><u>pola formularza</u></b> - wpisanie wartości do okienka input (np. przez .value),<br>
+<b><u>tabela</u></b> - wstawienie tekstu do komórki tabeli (np. przez innerHTML).</p>
+
+<p><b>2. Czym jest funkcja w JS?</b><br>
+a) Jest to <b><u>zbiór zgrupowanych instrukcji</u></b>, które uruchamiamy przez podanie ich nazwy,<br>
+b) każda funkcja po wywołaniu <b><u>wykonuje swój wewnętrzny kod</u></b>,<br>
+c) funkcja może mieć <b><u>argumenty</u></b>, które wchodzą do jej wnętrza i są tam przetwarzane, np. suma_kol(a, b),<br>
+d) może (nie zawsze) <b><u>zwrócić obliczoną wartość</u></b> zapisaną po słowie kluczowym <b>return</b>.</p>
+
+<p><b>3. Metody obiektu document</b></p>
+<table border="1" cellpadding="6">
+<tr><th>Metoda</th><th>Opis</th></tr>
+<tr><td><b><u>getElementById("id")</u></b></td><td>dostęp do elementu o konkretnej wartości atrybutu id</td></tr>
+<tr><td><b><u>getElementsByTagName("znacznik")</u></b></td><td>dostęp do wszystkich elementów o danym znaczniku, np. P lub DIV</td></tr>
+<tr><td><b><u>getElementsByName("nazwa")</u></b></td><td>dostęp do wszystkich elementów o konkretnej wartości atrybutu name</td></tr>
+</table>
+
+<p><b>4. Właściwości pobranego elementu</b><br>
+<b>innerHTML</b><br>
+<u>umożliwia odczyt, zmianę, wstawienie albo usunięcie kodu HTML z danego elementu (np. z komórki tabeli).</u><br><br>
+<b>innerText</b><br>
+<u>umożliwia określenie ciągu znaków, który zostanie umieszczony w elemencie.</u><br><br>
+<b>className</b><br>
+<u>umożliwia określenie klasy CSS użytej do prezentacji elementu.</u></p>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>
+</textarea>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 18</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 18
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function suma_kol(a, b) {
+  return a + b;
+}
+function odejmowanie_kol(a, b) {
+  return a - b;
+}
+function mnozenie_kol(a, b) {
+  return a * b;
+}
+function od_kwadratu_kol(a, b) {
+  return a + "^2 = " + (a * a) + "<br>" + b + "^2 = " + (b * b);
+}
+function reszta_z_dzielenia_a_przez_b_kol(a, b) {
+  return a % b;
+}
+</script>
+</head>
+<body>
+<div style="color:navy;font-size:30px;">
+<script>
+var a = parseFloat(prompt("a=", ""));
+var b = parseFloat(prompt("b=", ""));
+document.write("a=" + a + " b=" + b + "<br><br>");
+document.write("suma=" + suma_kol(a, b) + "<br>");
+document.write("różnica=" + odejmowanie_kol(a, b) + "<br>");
+document.write("iloczyn=" + mnozenie_kol(a, b) + "<br>");
+document.write("kwadraty:<br>" + od_kwadratu_kol(a, b) + "<br>");
+document.write("reszta z dzielenia a przez b=" + reszta_z_dzielenia_a_przez_b_kol(a, b) + "<br>");
+</script>
+</div>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

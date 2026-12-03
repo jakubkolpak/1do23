@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 9</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 9
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function show_prompt() {
+  var name = prompt("Napisz imię", "Imię Nazwisko");
+  if (name != null && name != "") {
+    document.getElementById("wynik").innerHTML = "Witaj " + name + "! jak się masz?";
+  }
+}
+</script>
+</head>
+<body>
+<h3>Zadanie 9 - Prompt Box</h3>
+<p><b>Zastosowanie:</b> Prompt Box jest używany, gdy użytkownik ma coś wpisać, np. hasło.
+Po kliknięciu <b><u>OK</u></b> metoda zwraca wpisaną wartość, a po <b><u>Cancel</u></b> zwraca <b><u>null</u></b>.</p>
+<input type="button" onclick="show_prompt()" value="Pokaż prompt box" />
+<div id="wynik" style="font-size:24px;color:green;"></div>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

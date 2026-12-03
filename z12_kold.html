@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 12</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 12
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<script>
+var dzien_urodzenia = 2;             // dzień urodzenia
+var rozmiar = 30 + dzien_urodzenia;  // wielkość znaków
+var D1_kol = parseFloat(prompt("D1=", ""));
+var G1_kol = parseFloat(prompt("G1=", ""));
+var D2_kol = parseFloat(prompt("D2=", ""));
+var G2_kol = parseFloat(prompt("G2=", ""));
+var sekund = ((D1_kol - D2_kol) * 24 + (G1_kol - G2_kol)) * 3600;
+document.write("<div style='color:green;font-size:" + rozmiar + "px;'>");
+document.write("D1=" + D1_kol + " G1=" + G1_kol + "<br>");
+document.write("D2=" + D2_kol + " G2=" + G2_kol + "<br>");
+document.write("Ilość sekund = " + sekund + "<br>");
+document.write("</div>");
+</script>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

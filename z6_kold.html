@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 6</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 6
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<h2>Zadanie 6 - teoria</h2>
+<p><b>1) Rodzaje okienek</b><br>
+W JavaScript są trzy okienka dialogowe:<br>
+<b><u>alert</u></b> - wyświetla okienko z informacją i przyciskiem OK,<br>
+<b><u>prompt</u></b> - okno, w którym użytkownik wpisuje wartość, zwracaną następnie do programu,<br>
+<b><u>confirm</u></b> - użytkownik coś potwierdza (OK) albo odrzuca (Cancel).</p>
+
+<p><b>2) Konwersja liczb</b><br>
+Wartość wczytana przez <b><u>prompt</u></b> jest <b><u>ciągiem znaków</u></b>, dlatego przed obliczeniami trzeba ją zamienić na liczbę:<br>
+<b><u>parseFloat(zmienna)</u></b> - konwersja do liczby zmiennoprzecinkowej,<br>
+<b><u>parseInt(zmienna)</u></b> - konwersja do liczby całkowitej,<br>
+<b><u>toString(zmienna)</u></b> - konwersja do ciągu znaków (łańcucha).</p>
+
+<p><b>3) Zasady nadawania nazw zmiennym</b><br>
+1. Nazwa musi się zaczynać od <b><u>litery</u></b>, znaku <b><u>$</u></b> lub <b><u>_</u></b>. Może zawierać tylko litery (bez polskich znaków), cyfry oraz $ i _.
+Poprawne: zmienna1, $wynik, _rozmiar. Błędne: 1zmienna, wynik gry, wysokość.<br>
+2. <b><u>Wielkość liter ma znaczenie</u></b> - Rekord i rekord to dwie różne zmienne.<br>
+3. Nie wolno używać <b><u>słów kluczowych</u></b> JavaScript jako nazw zmiennych.</p>
+
+<p><b>4) Typy zmiennych w JavaScript</b><br>
+Typ zmiennej jest ustalany dopiero w momencie <b><u>przypisania wartości</u></b>. Podstawowe typy:<br>
+<b><u>Number</u></b> - typ liczbowy (całkowite i zmiennoprzecinkowe),<br>
+<b><u>String</u></b> - typ tekstowy,<br>
+<b><u>Boolean</u></b> - typ logiczny (true / false),<br>
+<b><u>Null</u></b> - pusta zawartość,<br>
+<b><u>Undefined</u></b> - typ niezidentyfikowany (zmienna bez wartości),<br>
+<b><u>Object</u></b> - obiekt.</p>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

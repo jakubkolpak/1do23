@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 19 - kod</title>
+<script>
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<textarea cols="90" rows="24">
+<html>
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 19</title>
+<link rel="stylesheet" href="styl.css">
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 19
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function Pole_koldysz() {
+  var a_kol = parseFloat(document.getElementById("dlugosc").value);
+  var b_kol = a_kol * a_kol;
+  document.getElementById("nazwa").innerHTML = "Pole kwadratu= " + b_kol.toFixed(2) + " cm^2";
+}
+function obwod_koldysz() {
+  var a_kol = parseFloat(document.getElementById("dlugosc").value);
+  var b_kol = 4 * a_kol;
+  document.getElementById("nazwa").innerHTML = "Obwód kwadratu= " + b_kol.toFixed(2) + " cm";
+}
+</script>
+</head>
+<body>
+<h1>Wszystko o KWADRACIE</h1>
+Podaj długość boku: <input type="text" id="dlugosc" value="podaj długość"> cm<br><br>
+<input type="button" value="Oblicz pole" onclick="Pole_koldysz()"><br><br>
+<input type="button" value="Oblicz obwód" onclick="obwod_koldysz()"><br><br>
+<div style="color:red;font-size:40px;" id="nazwa"></div>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>
+</textarea>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

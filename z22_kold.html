@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 22</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 22
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function Pole_koldysz(a_kol, b_kol) {
+  return a_kol * b_kol;
+}
+function obwod_koldysz(a_kol, b_kol) {
+  return 2 * a_kol + 2 * b_kol;
+}
+function oblicz_koldysz() {
+  var a_kol = parseFloat(document.getElementsByName("a_dana_kol")[0].value);
+  var b_kol = parseFloat(document.getElementsByName("b_dana_kol")[0].value);
+  var p = Pole_koldysz(a_kol, b_kol);
+  var o = obwod_koldysz(a_kol, b_kol);
+  document.getElementsByName("pole")[0].value = p.toFixed(2);
+  document.getElementsByName("obw")[0].value = o.toFixed(2);
+  document.getElementById("wyprowadz_pole_kol").innerHTML = "Pole = " + p.toFixed(2);
+  document.getElementById("wyprowadz_obwod_kol").innerHTML = "Obwód = " + o.toFixed(2);
+}
+</script>
+</head>
+<body>
+<h3>Pole i obwód prostokąta</h3>
+<form>
+a= <input size="6" name="a_dana_kol">
+b= <input size="6" name="b_dana_kol">
+<br><br>
+<input type="button" value="oblicz" onclick="oblicz_koldysz()">
+<br><br>
+Pole= <input size="8" name="pole">
+Obwód= <input size="8" name="obw">
+</form>
+<table border="1" cellpadding="5">
+<tr><td id="wyprowadz_pole_kol"></td></tr>
+<tr><td id="wyprowadz_obwod_kol"></td></tr>
+</table>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

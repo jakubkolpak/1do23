@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 10</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 10
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<div style="color:red;font-size:50px;">
+<script>
+var liczba1 = prompt("liczba1=", "");
+var liczba2 = prompt("liczba2=", "");
+var suma;
+var a = parseFloat(liczba1);
+var b = parseFloat(liczba2);
+suma = a + b;
+document.write("suma=" + a + " + " + b + " = " + suma + "<br>");
+</script>
+</div>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

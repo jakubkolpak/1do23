@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 21</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 21
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function V(r, h) {
+  var r_liczba = parseFloat(r);
+  var h_liczba = parseFloat(h);
+  var V_wynik = Math.PI * r_liczba * r_liczba * h_liczba;
+  document.getElementsByName("obj")[0].value = V_wynik.toFixed(2);          // do formularza
+  alert("V=" + V_wynik.toFixed(2) + " cm^3");                               // do okna alert
+  document.getElementById("pokaz1").innerHTML = "V=" + V_wynik.toFixed(2) + " cm^3"; // do tabeli
+}
+function Pc(r, h) {
+  var r_liczba = parseFloat(r);
+  var h_liczba = parseFloat(h);
+  var Pc_wynik = 2 * Math.PI * r_liczba * r_liczba + 2 * Math.PI * r_liczba * h_liczba;
+  document.getElementsByName("pole")[0].value = Pc_wynik.toFixed(2);
+  alert("Pc=" + Pc_wynik.toFixed(2) + " cm^2");
+  document.getElementById("pokaz2").innerHTML = "Pc=" + Pc_wynik.toFixed(2) + " cm^2";
+}
+</script>
+</head>
+<body>
+<h3>Obliczanie V i Pc walca</h3>
+<form name="formularz" onsubmit="V(this.promien.value, this.wysokosc.value); Pc(this.promien.value, this.wysokosc.value); return false">
+Podaj r= <input size="6" name="promien">
+Podaj h= <input size="6" name="wysokosc">
+<br><br>
+<input type="submit" value="oblicz">
+<br><br>
+V= <input size="6" name="obj">
+Pc= <input size="6" name="pole">
+</form>
+<table border="1" cellpadding="5">
+<tr><td id="pokaz1"></td></tr>
+<tr><td id="pokaz2"></td></tr>
+</table>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

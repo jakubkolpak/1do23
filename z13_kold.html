@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 13</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 13
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<div style="font-size:40px;color:purple;">
+<script>
+var m_kol = parseInt(prompt("m=", ""));
+// 1/m = 1/(m+1) + 1/(m*(m+1))
+document.write("m=" + m_kol + "<br>");
+document.write("1/" + m_kol + " = 1/" + (m_kol + 1) + " + 1/" + (m_kol * (m_kol + 1)) + "<br>");
+</script>
+</div>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

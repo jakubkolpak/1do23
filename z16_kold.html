@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 16</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 16
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function dopasuj_koldysz() {
+  // dobiera wielkość liter tak, aby druga linia zajęła całą szerokość okna
+  var el = document.getElementById("linia2");
+  el.style.fontSize = "20px";
+  el.style.fontSize = (20 * (window.innerWidth - 30) / el.offsetWidth) + "px";
+}
+</script>
+</head>
+<body>
+<div style="color:navy;">
+<script>
+var A = parseFloat(prompt("Podaj pierwszą liczbę A=", ""));
+var B = parseFloat(prompt("Podaj drugą liczbę B=", ""));
+var w1 = Math.pow(A, 3);
+var w2 = 3 * Math.pow(A, 2) * B;
+var w3 = 3 * A * Math.pow(B, 2);
+var w4 = Math.pow(B, 3);
+var wynik = Math.pow(A + B, 3);
+document.write("wczytane liczby:&nbsp;&nbsp;&nbsp;&nbsp;A=" + A + "&nbsp;&nbsp;&nbsp;&nbsp;B=" + B + "<br><br>");
+document.write("<span id='linia2' style='display:inline-block;white-space:nowrap;'>");
+document.write("(" + A + " + " + B + ")^3= " + A + "^3 + 3*((" + A + ")^2)*(" + B + ") + 3*(" + A + ")*((" + B + ")^2) + " + B + "^3 = " + w1 + " + " + w2 + " + " + w3 + " + " + w4 + " = " + wynik);
+document.write("</span>");
+dopasuj_koldysz();
+</script>
+</div>
+<br><br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

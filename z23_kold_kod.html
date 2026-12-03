@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 23 - kod</title>
+<script>
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<textarea cols="90" rows="24">
+<html>
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 23</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 23
+function okno_zamknij_koldysz() {
+  window.close()
+}
+function dlugosc_drabiny_kol(d_kol, x_kol) {
+  return Math.sqrt(d_kol * d_kol + x_kol * x_kol);
+}
+function kat_drabiny_kol(d_kol, x_kol) {
+  return Math.atan(d_kol / x_kol) * 180 / Math.PI;
+}
+function oblicz_koldysz() {
+  var d_kol = parseFloat(document.getElementsByName("D")[0].value);
+  var x_kol = parseFloat(document.getElementsByName("X")[0].value);
+  document.getElementsByName("dlugosc")[0].value = dlugosc_drabiny_kol(d_kol, x_kol).toFixed(2);
+  document.getElementsByName("kat")[0].value = kat_drabiny_kol(d_kol, x_kol).toFixed(2);
+}
+</script>
+</head>
+<body>
+<h3>Drabina oparta o mur</h3>
+<form>
+D - wysokość oparcia drabiny [m]: <input size="8" name="D"><br><br>
+X - odległość drabiny od muru [m]: <input size="8" name="X"><br><br>
+<input type="button" value="oblicz" onclick="oblicz_koldysz()"><br><br>
+Długość drabiny [m]: <input size="8" name="dlugosc"><br><br>
+Kąt nachylenia drabiny [stopnie]: <input size="8" name="kat">
+</form>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>
+</textarea>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 11 - kod</title>
+<script>
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<textarea cols="90" rows="24">
+<html>
+<head>
+<meta charset="utf-8">
+<title>Jakub Kołdysz - Zadanie 11</title>
+<script>
+// Jakub Kołdysz 03.12.2026
+// Zadanie 11
+function okno_zamknij_koldysz() {
+  window.close()
+}
+</script>
+</head>
+<body>
+<script>
+var dzien_urodzenia = 2;           
+var rozmiar = 30 + dzien_urodzenia; 
+var D1_kol = prompt("D1=", "");
+var D2_kol = prompt("D2=", "");
+var a = parseFloat(D1_kol);
+var b = parseFloat(D2_kol);
+var sekund = (a - b) * 24 * 60 * 60;
+document.write("<div style='color:green;font-size:" + rozmiar + "px;'>");
+document.write("Ilość sekund między dniami " + a + " i " + b + " = " + sekund + "<br>");
+document.write("</div>");
+</script>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>
+</textarea>
+<br>
+<input type="button" value="zamknij okno" onclick="okno_zamknij_koldysz()" />
+</body>
+</html>
